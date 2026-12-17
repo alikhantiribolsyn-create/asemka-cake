@@ -396,21 +396,8 @@
     }
 
     /* =========================================================================
-       3. ПРОМО-КАРУСЕЛЬ ХИТОВ И СЕТОВ
+       3. ЗАГОЛОВКИ СЕКЦИЙ
        ========================================================================= */
-    .promo-section {
-      margin-bottom: 18px;
-    }
-
-    .section-top-row {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 0 2px;
-      margin-bottom: 10px;
-    }
-
     .section-heading {
       font-family: var(--font-serif);
       font-size: 1.25rem;
@@ -426,201 +413,6 @@
         font-size: 1.45rem;
       }
     }
-
-    .section-script {
-      font-family: var(--font-script);
-      font-size: 1.2rem;
-      color: var(--sakura);
-      font-weight: 700;
-      white-space: nowrap;
-    }
-
-    .promo-carousel {
-      display: flex;
-      gap: 12px;
-      overflow-x: auto;
-      padding: 2px 2px 8px;
-      scroll-snap-type: x mandatory;
-    }
-
-    .promo-card {
-      flex-shrink: 0;
-      width: 268px;
-      border-radius: 22px;
-      padding: 14px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow-card);
-      scroll-snap-align: start;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    @media (min-width: 640px) {
-      .promo-card {
-        width: 292px;
-      }
-      .promo-card:hover {
-        transform: translateY(-2px);
-        box-shadow: var(--shadow-hover);
-      }
-    }
-
-    .promo-card-dark {
-      width: 300px;
-      color: #FFFFFF;
-      border: none;
-      position: relative;
-      overflow: hidden;
-      background:
-        radial-gradient(circle at 86% 18%, rgba(255, 198, 86, 0.34) 0%, transparent 48%),
-        radial-gradient(circle at 12% 88%, rgba(216, 56, 41, 0.42) 0%, transparent 52%),
-        linear-gradient(135deg, #24130F 0%, #4C1E15 58%, #24130F 100%);
-      box-shadow: 0 12px 28px rgba(45, 20, 14, 0.28);
-    }
-
-    @media (min-width: 640px) {
-      .promo-card-dark {
-        width: 356px;
-      }
-    }
-
-    .promo-dark-body {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .promo-dark-art {
-      width: 96px;
-      height: 82px;
-      border-radius: 14px;
-      overflow: hidden;
-      flex-shrink: 0;
-      border: 1px solid rgba(255, 255, 255, 0.14);
-    }
-
-    .promo-dark-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      padding: 3px 9px;
-      border-radius: var(--radius-pill);
-      background: var(--gold);
-      color: var(--espresso);
-      font-size: 0.66rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-      margin-bottom: 6px;
-    }
-
-    .promo-dark-title {
-      font-family: var(--font-serif);
-      font-weight: 700;
-      font-size: 1.02rem;
-      line-height: 1.2;
-      margin-bottom: 4px;
-    }
-
-    .promo-dark-desc {
-      font-size: 0.72rem;
-      color: rgba(255, 255, 255, 0.85);
-      line-height: 1.3;
-    }
-
-    .promo-dark-footer {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .promo-dark-price {
-      padding: 5px 12px;
-      border-radius: 12px;
-      background: #F6C84C;
-      color: var(--espresso);
-      font-weight: 800;
-      font-size: 0.98rem;
-    }
-
-    .promo-dark-btn {
-      padding: 8px 14px;
-      border-radius: var(--radius-pill);
-      background: #FFFFFF;
-      color: var(--espresso);
-      font-size: 0.78rem;
-      font-weight: 800;
-      transition: transform 0.14s ease, background 0.2s ease;
-    }
-    .promo-dark-btn:active { transform: scale(0.95); }
-
-    .promo-light-top {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .promo-thumb {
-      width: 72px;
-      height: 64px;
-      border-radius: 14px;
-      overflow: hidden;
-      flex-shrink: 0;
-      background: var(--bg-cream);
-      border: 1px solid var(--border);
-    }
-
-    .promo-light-title {
-      font-weight: 800;
-      font-size: 0.9rem;
-      color: var(--espresso);
-      line-height: 1.2;
-      margin-top: 4px;
-    }
-
-    .promo-light-desc {
-      font-size: 0.72rem;
-      color: var(--mocha);
-      margin-top: 3px;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    .promo-light-footer {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-top: 8px;
-      border-top: 1px dashed var(--border);
-    }
-
-    .promo-light-price {
-      font-weight: 800;
-      font-size: 0.94rem;
-      color: var(--espresso);
-    }
-
-    .promo-add-btn {
-      padding: 7px 12px;
-      border-radius: var(--radius-pill);
-      background: var(--bg-blush);
-      color: var(--sakura);
-      font-size: 0.76rem;
-      font-weight: 800;
-      transition: background 0.18s ease, color 0.18s ease, transform 0.14s ease;
-    }
-    .promo-add-btn:hover {
-      background: var(--sakura);
-      color: #FFFFFF;
-    }
-    .promo-add-btn:active { transform: scale(0.95); }
 
     /* =========================================================================
        4. ЛИПКАЯ ПАНЕЛЬ КАТЕГОРИЙ
@@ -1083,12 +875,6 @@
       font-size: 0.98rem;
     }
 
-    .floating-cart-hint {
-      font-size: 0.72rem;
-      color: rgba(255, 255, 255, 0.78);
-      text-align: left;
-      padding-left: 38px;
-    }
 
     @keyframes cartPop {
       0% { transform: scale(1); }
@@ -1213,37 +999,6 @@
       flex-direction: column;
       gap: 18px;
       flex: 1;
-    }
-
-    .delivery-progress {
-      background: var(--sage-soft);
-      border: 1px solid rgba(79, 138, 91, 0.22);
-      border-radius: 16px;
-      padding: 11px 14px;
-    }
-
-    .delivery-progress-text {
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: var(--sage);
-      text-align: center;
-      margin-bottom: 7px;
-    }
-
-    .progress-track {
-      width: 100%;
-      height: 7px;
-      border-radius: var(--radius-pill);
-      background: #FFFFFF;
-      overflow: hidden;
-    }
-
-    .progress-fill {
-      height: 100%;
-      border-radius: var(--radius-pill);
-      background: var(--sage);
-      width: 0%;
-      transition: width 0.3s ease;
     }
 
     .cart-list {
@@ -1507,7 +1262,7 @@
       border-color: var(--sakura);
     }
 
-    /* Простая модалка для Kaspi Red / Копирования текста */
+    /* Простая модалка для Kaspi / Копирования текста */
     .dialog-card {
       width: calc(100% - 28px);
       max-width: 420px;
@@ -1598,16 +1353,15 @@
             </div>
           </div>
 
-          <button type="button" class="kaspi-pill" onclick="openModal('kaspi-modal')" aria-label="Оплата Kaspi Red">
+          <button type="button" class="kaspi-pill" onclick="openModal('kaspi-modal')" aria-label="Оплата Kaspi">
             <span class="kaspi-dot"></span>
-            <span>Kaspi Red</span>
+            <span>Kaspi</span>
           </button>
         </div>
 
         <!-- Горизонтальные инфо-чипы -->
         <div class="info-chips no-scrollbar">
-          <a href="tel:+77076140418" class="info-chip info-chip-sage">📞 +7 707 614 0418</a>
-          <div class="info-chip">🚚 Бесплатно от 5 000 ₸</div>
+          <a href="tel:+77714219162" class="info-chip info-chip-sage">📞 +7 (771) 421-91-62</a>
           <a href="https://instagram.com/asemkab_tattileri" target="_blank" rel="noopener noreferrer" class="info-chip info-chip-pink">📸 @asemkab_tattileri</a>
           <div class="info-chip">🕒 Ежедневно</div>
         </div>
@@ -1630,16 +1384,7 @@
       </div>
     </header>
 
-    <!-- 2. ПРОМО-КАРУСЕЛЬ -->
-    <section class="promo-section">
-      <div class="section-top-row">
-        <h2 class="section-heading">Сеты и хиты меню</h2>
-        <span class="section-script">с любовью к вашим вкусам ♡</span>
-      </div>
-      <div id="promo-carousel" class="promo-carousel no-scrollbar"></div>
-    </section>
-
-    <!-- 3. ЛИПКАЯ ПАНЕЛЬ КАТЕГОРИЙ -->
+    <!-- 2. ЛИПКАЯ ПАНЕЛЬ КАТЕГОРИЙ -->
     <div class="sticky-cats">
       <div id="categories-bar" class="cats-bar no-scrollbar"></div>
     </div>
@@ -1662,8 +1407,8 @@
         <p class="footer-script">Приятного аппетита! ♡</p>
         <p class="footer-sub">Asemka Cake • Кофейня и кондитерская</p>
         <div class="footer-actions">
-          <a href="tel:+77076140418" class="footer-btn footer-btn-call">📞 Позвонить (+7 707 614 0418)</a>
-          <a href="https://wa.me/77076140418" target="_blank" rel="noopener noreferrer" class="footer-btn footer-btn-wa">💬 Написать в WhatsApp</a>
+          <a href="tel:+77714219162" class="footer-btn footer-btn-call">📞 Позвонить (+7 (771) 421-91-62)</a>
+          <a href="https://wa.me/77714219162" target="_blank" rel="noopener noreferrer" class="footer-btn footer-btn-wa">💬 Написать в WhatsApp</a>
           <a href="https://instagram.com/asemkab_tattileri" target="_blank" rel="noopener noreferrer" class="footer-btn footer-btn-ig">📸 Instagram @asemkab_tattileri</a>
         </div>
       </div>
@@ -1680,7 +1425,6 @@
         </div>
         <span id="floating-total" class="floating-cart-total tabular">0 ₸</span>
       </div>
-      <div id="floating-hint" class="floating-cart-hint"></div>
     </button>
   </div>
 
@@ -1690,7 +1434,7 @@
       <div class="sheet-header">
         <div>
           <h2 class="sheet-title">Ваш заказ</h2>
-          <p class="sheet-sub">Asemka Cake • +7 707 614 0418</p>
+          <p class="sheet-sub">Asemka Cake • +7 (771) 421-91-62</p>
         </div>
         <div class="sheet-header-actions">
           <button type="button" class="text-btn-clear" onclick="clearCart()">Очистить</button>
@@ -1699,14 +1443,6 @@
       </div>
 
       <div class="sheet-body">
-        <!-- Прогресс бесплатной доставки -->
-        <div id="delivery-progress" class="delivery-progress">
-          <p id="delivery-progress-text" class="delivery-progress-text"></p>
-          <div class="progress-track">
-            <div id="delivery-progress-fill" class="progress-fill"></div>
-          </div>
-        </div>
-
         <!-- Список товаров -->
         <div id="cart-list" class="cart-list"></div>
 
@@ -1741,12 +1477,8 @@
           <div>
             <p class="field-group-label">Способ оплаты</p>
             <div class="payment-list">
-              <button type="button" class="pay-card active" data-pay="Kaspi Red" onclick="setPayment('Kaspi Red')">
-                <span class="pay-left"><span class="pay-dot" style="background:var(--kaspi);"></span>Kaspi Red</span>
-                <span class="pay-check">✓</span>
-              </button>
-              <button type="button" class="pay-card" data-pay="Kaspi QR / Перевод" onclick="setPayment('Kaspi QR / Перевод')">
-                <span class="pay-left"><span class="pay-dot" style="background:var(--gold);"></span>Kaspi QR / Перевод</span>
+              <button type="button" class="pay-card active" data-pay="Kaspi" onclick="setPayment('Kaspi')">
+                <span class="pay-left"><span class="pay-dot" style="background:var(--kaspi);"></span>Kaspi</span>
                 <span class="pay-check">✓</span>
               </button>
               <button type="button" class="pay-card" data-pay="Наличные" onclick="setPayment('Наличные')">
@@ -1784,7 +1516,7 @@
     </div>
   </div>
 
-  <!-- МОДАЛКА: KASPI RED ИНФО -->
+  <!-- МОДАЛКА: KASPI ИНФО -->
   <div id="kaspi-modal" class="modal-backdrop" onclick="onBackdropClick(event, 'kaspi-modal')">
     <div class="dialog-card">
       <div style="display:flex;justify-content:space-between;align-items:center;">
@@ -1792,18 +1524,14 @@
         <button type="button" class="close-circle" onclick="closeModal('kaspi-modal')" aria-label="Закрыть">×</button>
       </div>
       <div style="padding:12px;border-radius:14px;background:var(--kaspi-soft);font-size:0.84rem;">
-        <strong style="color:var(--kaspi);">Kaspi Red</strong><br/>
-        Удобная оплата в рассрочку на комбо, сеты и любые заказы.
-      </div>
-      <div style="padding:12px;border-radius:14px;background:var(--gold-soft);font-size:0.84rem;">
-        <strong>Kaspi QR / Перевод</strong><br/>
-        После подтверждения заказа в WhatsApp.
+        <strong style="color:var(--kaspi);">Kaspi</strong><br/>
+        Оплата через Kaspi после подтверждения заказа в WhatsApp.
       </div>
       <div style="padding:12px;border-radius:14px;background:var(--sage-soft);font-size:0.84rem;">
         <strong style="color:var(--sage);">Наличные</strong><br/>
         Курьеру при доставке или при самовывозе.
       </div>
-      <button type="button" class="btn-primary-dark" style="width:100%;margin-top:4px;" onclick="selectKaspiAndClose()">Выбрать Kaspi Red</button>
+      <button type="button" class="btn-primary-dark" style="width:100%;margin-top:4px;" onclick="selectKaspiAndClose()">Выбрать Kaspi</button>
     </div>
   </div>
 
@@ -1830,10 +1558,9 @@
        ========================================================================= */
     const STORE = {
       name: 'Asemka Cake',
-      phone: '+7 707 614 0418',
-      waPhone: '77076140418',
-      instagram: '@asemkab_tattileri',
-      freeDeliveryFrom: 5000
+      phone: '+7 (771) 421-91-62',
+      waPhone: '77714219162',
+      instagram: '@asemkab_tattileri'
     };
 
     const CATEGORIES = [
@@ -1965,7 +1692,7 @@
       cart: [], // [{ key, id, qty, cheese }]
       donerCheeseChecked: false,
       mode: 'delivery', // 'delivery' | 'pickup'
-      payment: 'Kaspi Red',
+      payment: 'Kaspi',
       lastOrderText: ''
     };
 
@@ -2078,49 +1805,6 @@
     /* =========================================================================
        РЕНДЕРИНГ
        ========================================================================= */
-    function renderPromo() {
-      const ids = ['s1', 's2', 's3', 's6', 'sal4'];
-      const el = document.getElementById('promo-carousel');
-      el.innerHTML = ids.map((id, i) => {
-        const item = findItem(id);
-        if (!item) return '';
-        if (i === 0) {
-          return `
-            <div class="promo-card promo-card-dark">
-              <div class="promo-dark-body">
-                <div class="promo-dark-art">${foodSVG(item)}</div>
-                <div>
-                  <span class="promo-dark-badge">👑 Хит компании</span>
-                  <h3 class="promo-dark-title">${item.name}</h3>
-                  <p class="promo-dark-desc">${item.desc}</p>
-                </div>
-              </div>
-              <div class="promo-dark-footer">
-                <span class="promo-dark-price tabular">${fmt(item.price)}</span>
-                <button type="button" class="promo-dark-btn" onclick="addToCart('${item.id}', false)">+ В корзину</button>
-              </div>
-            </div>
-          `;
-        }
-        return `
-          <div class="promo-card">
-            <div class="promo-light-top">
-              <div class="promo-thumb">${foodSVG(item)}</div>
-              <div style="min-width:0;">
-                ${getBadge(item.badge, item.badgeType)}
-                <h3 class="promo-light-title">${item.name}</h3>
-                <p class="promo-light-desc">${item.desc || ''}</p>
-              </div>
-            </div>
-            <div class="promo-light-footer">
-              <span class="promo-light-price tabular">${fmt(item.price)}</span>
-              <button type="button" class="promo-add-btn" onclick="addToCart('${item.id}', false)">+ В корзину</button>
-            </div>
-          </div>
-        `;
-      }).join('');
-    }
-
     function renderCategories() {
       const bar = document.getElementById('categories-bar');
       bar.innerHTML = CATEGORIES.map(cat => `
@@ -2235,9 +1919,6 @@
       const btn = document.getElementById('floating-cart-btn');
       document.getElementById('floating-count').textContent = count;
       document.getElementById('floating-total').textContent = fmt(subtotal);
-      document.getElementById('floating-hint').textContent = subtotal >= STORE.freeDeliveryFrom
-        ? '🎉 Доставка бесплатная!'
-        : `До бесплатной доставки: ${fmt(STORE.freeDeliveryFrom - subtotal)}`;
 
       if (count > 0) {
         wrap.classList.add('visible');
@@ -2290,7 +1971,6 @@
       const empty = document.getElementById('cart-empty');
       const form = document.getElementById('checkout-form');
       const footer = document.getElementById('sheet-footer');
-      const prog = document.getElementById('delivery-progress');
       const { subtotal } = getTotals();
 
       if (!state.cart.length) {
@@ -2298,24 +1978,12 @@
         empty.classList.add('visible');
         form.style.display = 'none';
         footer.style.display = 'none';
-        prog.style.display = 'none';
         return;
       }
 
       empty.classList.remove('visible');
       form.style.display = 'flex';
       footer.style.display = 'flex';
-
-      if (state.mode === 'delivery') {
-        prog.style.display = 'block';
-        const pct = Math.min(100, Math.round((subtotal / STORE.freeDeliveryFrom) * 100));
-        document.getElementById('delivery-progress-fill').style.width = pct + '%';
-        document.getElementById('delivery-progress-text').textContent = subtotal >= STORE.freeDeliveryFrom
-          ? '🎉 Доставка бесплатная!'
-          : `До бесплатной доставки осталось ${fmt(STORE.freeDeliveryFrom - subtotal)}`;
-      } else {
-        prog.style.display = 'none';
-      }
 
       list.innerHTML = state.cart.map(c => {
         const item = findItem(c.id);
@@ -2343,9 +2011,6 @@
       if (state.mode === 'pickup') {
         delEl.textContent = 'Самовывоз — 0 ₸';
         delEl.className = 'summary-free';
-      } else if (subtotal >= STORE.freeDeliveryFrom) {
-        delEl.textContent = 'Бесплатно';
-        delEl.className = 'summary-free';
       } else {
         delEl.textContent = 'По тарифу / уточняется';
         delEl.className = '';
@@ -2370,9 +2035,9 @@
     }
 
     function selectKaspiAndClose() {
-      setPayment('Kaspi Red');
+      setPayment('Kaspi');
       closeModal('kaspi-modal');
-      showToast('Выбрана оплата: Kaspi Red');
+      showToast('Выбрана оплата: Kaspi');
     }
 
     function buildOrderText() {
@@ -2383,7 +2048,7 @@
 
       const deliveryLabel = state.mode === 'pickup'
         ? 'Самовывоз — 0 ₸'
-        : subtotal >= STORE.freeDeliveryFrom ? 'Бесплатно' : 'По тарифу (уточняется)';
+        : 'По тарифу (уточняется)';
 
       const lines = state.cart.map((c, idx) => {
         const item = findItem(c.id);
@@ -2536,7 +2201,6 @@
     });
 
     loadForm();
-    renderPromo();
     renderCategories();
     renderMenu();
     updateFloating(false);
